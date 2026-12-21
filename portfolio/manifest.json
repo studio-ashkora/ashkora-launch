@@ -1,0 +1,90 @@
+{
+ "project": "Quillon",
+ "slug": "launch",
+ "images": [
+  {
+   "file": "01-run-gate.jpg",
+   "caption": "The Run in the first viewport: an agent has planned the work, made its tool calls and stopped at a needs-approval gate",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "02-run-approved.jpg",
+   "caption": "After Approve: the write goes ahead and the action is added to the audit trail beside the plan",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "03-run-support.jpg",
+   "caption": "Support triage: a different plan, different tools and a different gate, in the same window",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "04-run-contract.jpg",
+   "caption": "Contract review: the third task, stopped at its gate before anything is changed",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "05-plan-editor.jpg",
+   "caption": "The plan editor: steps with their tools, reordering, an ask-first switch and a plan.yaml that updates as you edit",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "06-permissions.jpg",
+   "caption": "The permissions matrix: read, write and ask-first grants per system, with the policy written out beside it",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "07-approval-inbox.jpg",
+   "caption": "The approval inbox: each waiting approval with the task it came from, what happens if you approve, and the A and R keys on the buttons",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "08-audit-log.jpg",
+   "caption": "The audit log: a strip draws every run's actions at their true times, above the searchable, filterable table with an export",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "09-docs.jpg",
+   "caption": "Docs: a run started from code, with a syntax-highlighted example and a copy button on the code block",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "10-request-access.jpg",
+   "caption": "Request access: a work-email form beside three statements: read only until write access is granted, a named approver for every change, and the general availability date",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "11-command-menu.jpg",
+   "caption": "The command menu on Ctrl K: go to a page, start one of the three tasks or copy the install command",
+   "device": "desktop",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "12-phone-run.jpg",
+   "caption": "The Run on a phone: the same plan, tool calls and gate in a single column",
+   "device": "phone",
+   "width": 1179,
+   "height": 2556
+  }
+ ]
+}

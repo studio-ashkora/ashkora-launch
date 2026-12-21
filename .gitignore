@@ -1,0 +1,35 @@
+# dependencies and build output
+node_modules
+.next
+.next-*
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets and local environment
+.env
+.env.*
+
+# design and AI tooling: internal records, not part of the product
+.impeccable/
+.claude/
+.hallmark/
+/AGENTS.md
+/CLAUDE.md
+/PRODUCT.md
+
+# internal scripts: screenshot capture and wording scans
+/tools/
+
+# editor, OS and temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.swp
+*.tmp
+*.pyc
+__pycache__/
+*.blend1
+coverage/
